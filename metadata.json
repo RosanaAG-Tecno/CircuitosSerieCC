@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Circuitos CC",
+  "description": "Un simulador de circuitos interactivo donde puedes arrastrar componentes, configurar valores y unirlos mediante cables para ver cómo funcionan en tiempo real.",
+  "requestFramePermissions": []
+}
